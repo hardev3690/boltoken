@@ -48,7 +48,7 @@ const FOLLOWUP_PATTERNS = [
 ];
 
 const REASON_MAP = [
-  { re: /તાવ|\bfever\b|\btaav\b/i, gu: 'તાવ', en: 'Fever', bringGu: 'જૂની દવાની ચિઠ્ઠી હોય તો સાથે લાવો', bringEn: 'Bring any previous medicine slip' },
+  { re: /(?<!બ)તાવ(?!વ|વા|વું|ો|ી)|\bfever\b|\btaav\b/i, gu: 'તાવ', en: 'Fever', bringGu: 'જૂની દવાની ચિઠ્ઠી હોય તો સાથે લાવો', bringEn: 'Bring any previous medicine slip' },
   { re: /શરદી|ઉધરસ|\bcold\b|\bcough\b|\bshardi\b/i, gu: 'શરદી અને ઉધરસ', en: 'Cold & cough', bringGu: 'જૂની રિપોર્ટ સાથે લાવો', bringEn: 'Bring previous reports' },
   { re: /ઘૂંટણ|સાંધા|પગમાં|\bknee\b|\bjoint\b|\bghutan\b/i, gu: 'ઘૂંટણનો દુખાવો', en: 'Knee pain', bringGu: 'જૂનો એક્સ-રે / રિપોર્ટ સાથે લાવો', bringEn: 'Bring previous X-ray / reports' },
   { re: /માથાના દુખા|માથું દુખ|\bheadache\b/i, gu: 'માથાનો દુખાવો', en: 'Headache', bringGu: 'જૂની રિપોર્ટ સાથે લાવો', bringEn: 'Bring previous reports' },
