@@ -1,0 +1,19 @@
+{
+  "name": "BolToken — Gujarati Voice-First Clinic Booking",
+  "short_name": "BolToken",
+  "description": "બોલો. ખાતરી કરો. ટોકન મેળવો. Gujarati voice-first clinic booking and live queue assistant.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071f36",
+  "theme_color": "#071f36",
+  "orientation": "portrait-primary",
+  "lang": "gu-IN",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
